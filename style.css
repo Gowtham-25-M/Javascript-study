@@ -1,0 +1,107 @@
+.nan{
+  background-color: rgb(27, 205, 211);
+  width: 100%;
+  height: 100%;
+  padding: 5px;
+  border-radius: 20px;
+}
+.butt button{
+  background-color:rgb(158, 9, 34);
+  color: black;
+  border-radius: 100%;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  padding-left: 30px;
+  padding-right: 30px;
+  font-size: 40px;
+  border: none;
+  position: fixed;
+  bottom: 50px;
+  right: 40px;
+ 
+}
+
+.container{
+  padding: 10px;
+}
+
+.book-container{
+ padding: 15px;
+ width: 25%;
+ background-color: black;
+ border-radius: 10px;
+ color: white;
+ margin: 30px;
+display:inline-block;
+vertical-align: text-top;
+}
+.book-container h2{
+  color: rgb(27, 205, 211);
+}
+
+.book-container button{
+ 
+  color:  rgb(27, 205, 211);
+}
+
+.popup{
+  background-color: black;
+  opacity: 0.7;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  display: none;
+
+}
+
+.popupbox{
+  background-color: rgb(27, 205, 211);
+  width: 40%;
+  padding: 30px;
+  border-radius: 10px;
+  position:absolute;
+  top: 30%;
+  left: 29%;
+  z-index: 2;
+  display: none;
+}
+
+.popupbox input{
+  background-color: transparent;
+  border: none;
+  width: 100%;
+  margin: 5px;
+  padding: 5px;
+  font-size: 20px;
+  border-bottom: solid black 2px;
+}
+
+.popupbox textarea{
+  background-color: transparent;
+  
+  width: 100%;
+  margin: 5px;
+  padding: 5px;
+  font-size: 20px;
+  border: solid black 2px;
+}
+
+.popupbox input::placeholder{
+  color: black;
+}
+.popupbox textarea::placeholder{
+  color: black;
+}
+
+.popupbox  button{
+  background-color: black;
+  padding-left: 20px;
+  padding-right: 20px;
+  border: none;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  margin: 5px;
+  color: white;
+}
